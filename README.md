@@ -264,7 +264,7 @@ This project demonstrates a practical OCR document reader using computer vision 
 
 ---
 
-## Author
+## Authors
 
 Affan
 Immad
