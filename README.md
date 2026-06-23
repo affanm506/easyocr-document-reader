@@ -266,8 +266,8 @@ This project demonstrates a practical OCR document reader using computer vision 
 
 ## Authors
 
-*Affan Azim Maniyar 2281418
-*Immaduddin Allah Yar 2284489
+Affan Azim Maniyar 2281418. 
+Immaduddin Allah Yar 2284489. 
 
 ---
 
